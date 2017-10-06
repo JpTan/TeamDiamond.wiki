@@ -12,7 +12,7 @@ Examples:
 
 
 ## Variable Names #
-Variable names should use lowercase letters. In case the name is composed of multiple words, follow the rule stated in [[Function Names]].
+Variable names should use lowercase letters. In case the name is composed of multiple words, follow the rule stated in [Function Names].
 
 Examples:  
 **char input**  
