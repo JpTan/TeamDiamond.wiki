@@ -1,8 +1,5 @@
 # Naming #
 
-## General Guidelines #
-
-
 ## Function Names #
 The whole name is used to describe the function. Underscores are used in place of spaces.
 
