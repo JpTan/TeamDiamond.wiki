@@ -1,22 +1,22 @@
 # Naming #
 
 ## General Guidelines #
-All names (such as function names, variables) should be short yet descriptive.
+
 
 ## Function Names #
-Function names should start with a lowercase letter, with the first letter of each succeeding word capitalized.
+The whole name is used to describe the function. Underscores are used in place of spaces.
 
 Examples:  
-**void createSquare()**  
-**int getSumOfStuff()**
+**void create_square()**  
+**int get_sum_of_stuff()**
 
 
 ## Variable Names #
-Variable names should use lowercase letters. In case the name is composed of multiple words, follow the rule stated in Function Names.
+Follow the rule stated in Function Names.
 
 Examples:  
 **char input**  
-**int sumOfScores**
+**int sum_of_scores**
 
 Counters should be named with single letters, such as *i*, *j*, etc.
 
