@@ -17,6 +17,13 @@ Examples:
 
 Counters should be named with single letters, such as *i*, *j*, etc.
 
+## Class Names#
+First letter of each word must be capitalized. All words must be together without spaces.
+
+Examples:
+IndexView()
+PaymentView()
+
 # Heading #
 All must follow proper indentation. Blocks of code should be indented the same amount.
 
